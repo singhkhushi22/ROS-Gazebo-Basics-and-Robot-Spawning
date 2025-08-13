@@ -1,0 +1,9 @@
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/uninstall.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/bme_gazebo_basics_uninstall.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/test.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/edit_cache.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/rebuild_cache.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/list_install_components.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/install.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/install/local.dir
+/home/khushi/Week-3-4-Gazebo-basics/build/bme_gazebo_basics/CMakeFiles/install/strip.dir

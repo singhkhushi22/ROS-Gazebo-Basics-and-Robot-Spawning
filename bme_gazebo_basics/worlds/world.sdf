@@ -1,3 +1,4 @@
+<?xml version="1.0" ?>
 <sdf version='1.10'>
   <world name='empty'>
     <physics name='4ms' type='ode'>
